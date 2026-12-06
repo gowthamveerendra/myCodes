@@ -1,4 +1,4 @@
-package com;
+package com.codes;
 
 public class IsPositive {
 public static void main(String[] args) {
