@@ -1,4 +1,4 @@
-package com.codes;
+package com.codes.www;
 
 public class SumOfFirstNum {
     public static void main(String[] args) {

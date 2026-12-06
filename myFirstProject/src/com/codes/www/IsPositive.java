@@ -1,4 +1,4 @@
-package com.codes;
+package com.codes.www;
 
 public class IsPositive {
 public static void main(String[] args) {
